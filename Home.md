@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/autonicer.svg)](https://pypi.org/project/autonicer/)
 
-AutoNICER is a CLI tool that allows for the automation of data retrieval from "nicermastr"(https://heasarc.gsfc.nasa.gov/W3Browse/nicer/nicermastr.html), and/or allows for the automation of NICER data reduction with the `nicerl2` pipeline and barycentric corrections. 
+AutoNICER is a CLI tool that allows for the automation of data retrieval from "nicermastr"(https://heasarc.gsfc.nasa.gov/W3Browse/nicer/nicermastr.html), and/or allows for the automation of NICER data reduction with the `nicerl2` pipeline and barycentric corrections. The allows autoNICER users the opportunity to process a high volume of NICER datasets with default and standardized data reduction scheme without the need of frequent analyst input.
 This project is unaffiliated with the NICER team, NASA, the Goddard Space Flight Center (GSFC), and the HEASARC. Thus, under no circumstances should anyone consider this project endorsed by or recommended by the aforementioned agencies and organizations.
 
 ## Disclaimer
