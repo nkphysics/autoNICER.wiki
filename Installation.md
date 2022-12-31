@@ -1,5 +1,3 @@
-# Installation
-
 AutoNICER is designed to work on top of an existing local installation of HEASoft, and can be installed through pip. 
 
 Please see the following for further details on installing autoNICER.
