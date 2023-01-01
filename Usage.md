@@ -23,5 +23,10 @@ Please ensure that the drive on your machine has enough disk memory as NICER dat
 
 3. Next you will be prompted to set the barycenter, compression, and logging options that will apply to each NICER dataset you retrieve and reduce.
 
+        Apply Bary-Center Correction: [y] 
+        Compress XTI files (.gz): [y] 
+        Write Output Log: [n] 
+
+
 
 # Using Existing Data
