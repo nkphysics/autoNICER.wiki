@@ -27,6 +27,8 @@ Please ensure that the drive on your machine has enough disk memory as NICER dat
         Compress XTI files (.gz): [y] 
         Write Output Log: [n] 
 
+4. From this point if everything resolves correctly you should see the autoNICER prompt.
 
+        autoNICER >
 
 # Using Existing Data
