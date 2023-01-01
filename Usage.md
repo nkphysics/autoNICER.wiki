@@ -21,7 +21,7 @@ Please ensure that the drive on your machine has enough disk memory as NICER dat
 > 2. When issuing the search query at the link above make sure NICER has observed the source you wish to pull data for, and make sure that data is publicly available.
 > > Note: In some cases it may take ~48 hours for the api to update once an OBSID dataset becomes publicly available.
 
-3. Next you will be prompted to set the barycenter, compression, and logging options that will apply to each NICER dataset you retrieve and reduce.
+3. Next you will be prompted to set the barycenter, compression, and logging options that will apply to each NICER dataset you retrieve and reduce. All are set with a simple y/n and the default values if nothing is entered are in brackets (e.g. []).
 
         Apply Bary-Center Correction: [y] 
         Compress XTI files (.gz): [y] 
