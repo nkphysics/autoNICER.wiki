@@ -21,11 +21,14 @@ Please ensure that the drive on your machine has enough disk memory as NICER dat
 > 2. When issuing the search query at the link above make sure NICER has observed the source you wish to pull data for, and make sure that data is publicly available.
 > > Note: In some cases it may take ~48 hours for the api to update once an OBSID dataset becomes publicly available.
 
-3. Next you will be prompted to set the barycenter, compression, and logging options that will apply to each NICER dataset you retrieve and reduce. All are set with a simple y/n and the default values if nothing is entered are in brackets (e.g. []).
+3. Next you will be prompted to set the barycenter, compression, and logging options that will apply to each NICER dataset you retrieve and reduce. All are set with a simple y/n and the default values if nothing is entered are in square bracket.
 
         Apply Bary-Center Correction: [y] 
         Compress XTI files (.gz): [y] 
         Write Output Log: [n] 
+> If file compression is selected all ufa.evt files will be compressed into gzips.
+
+> If the output log option is selected, a .csv file will be written out and will record the full path to either the barycenter corrected mpu7_cl.evt file or the non-barycenter corrected mpu7_cl.evt file (depending on whether a barycenter correction was performed or not).  
 
 4. From this point if everything resolves correctly you should see the autoNICER prompt.
 
