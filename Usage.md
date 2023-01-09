@@ -2,7 +2,7 @@
 
 To get started with autoNICER, you'll want to establish a location on your machine that you want store NICER data (If you do not already have one).
 
-Navigate to this location from your terminal and this will be your working directory. You should call autoNICER from by typing `autonicer`.
+Navigate to this location from your terminal and this will be your working directory. You should call autoNICER from this directory by typing `autonicer`.
 
 Please ensure that the drive on your machine has enough disk memory as NICER datasets can be quite large (>25GBs) and will create some temporary files throughout the data reduction, so also make sure to leave yourself some extra room!
 
@@ -12,9 +12,9 @@ Please ensure that the drive on your machine has enough disk memory as NICER dat
 
         autonicer
 
-2. You will be prompted to enter the name of the source object you wish with to query the `nicermastr` catalog for. Enter the name of the source you wish to retrieve data for. 
+2. You will be prompted to enter the name of the source object you wish with to query the `nicermastr` catalog for. Enter the name of the source you wish to retrieve data for. (the following uses PSR_B0531+21 as an example)
 
-        Target: PSR_B0531+21 (As an example)
+        Target: PSR_B0531+21
 
 > Quick Tip: If you are encountering issues with the source name resolving, ensure the following at the HEASARC archive (https://heasarc.gsfc.nasa.gov/db-perl/W3Browse/w3browse.pl):
 > 1. The source name resolves in the browse search (Enter the source name in the search box @ the link above and make sure it doesn't give you an error)
@@ -29,6 +29,8 @@ Please ensure that the drive on your machine has enough disk memory as NICER dat
 > If file compression is selected all ufa.evt files will be compressed into gzips.
 
 > If the output log option is selected, a .csv file will be written out and will record the full path to either the barycenter corrected mpu7_cl.evt file or the non-barycenter corrected mpu7_cl.evt file (depending on whether a barycenter correction was performed or not).  
+
+> If a barycenter correction is performed the non-barycenter corrected mpu7_cl.evt file will also be gzipped
 
 4. From this point if everything resolves correctly you should see the autoNICER prompt.
 
@@ -45,7 +47,7 @@ If the OBISD is found it will be queued up for retrieval and reduction once you 
 
 Each OBSID entry into the autoNICER prompt that is then queued up will be on standby until you enter the command `done` into the autoNICER prompt. This will allow you to remove OBSIDs you may have mistakenly added or will allow you to add more OBISDs.
 
-To see all the OBSIDs you can enter `sel` as seen below, which will list all OBSIDs currently in the queue.
+To see all the OBSIDs you have selected, enter `sel` as seen below, which will list all OBSIDs currently in the queue.
 
         autoNICER > sel
 
@@ -56,4 +58,10 @@ If you made a mistake with your previous OBSID entry, you can remove the previou
 If you really messed up and just want to start over but with the same source target and settings you can enter `rm all` into the command prompt which will clear the entire queue... i.e.
 
         autoNICER > rm all
+
+If you have numerous OBSID's selected, and you want to eliminate a specific one from the queue you can enter `rm` followed by the OBSID you want to remove... i.e. (using the OBSID 3013010102 as an example)
+
+        autoNICER > rm 3013010102
+
+
 # Using Existing Data
