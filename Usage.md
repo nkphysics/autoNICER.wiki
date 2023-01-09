@@ -47,6 +47,10 @@ If the OBISD is found it will be queued up for retrieval and reduction once you 
 
 Each OBSID entry into the autoNICER prompt that is then queued up will be on standby until you enter the command `done` into the autoNICER prompt. This will allow you to remove OBSIDs you may have mistakenly added or will allow you to add more OBISDs.
 
+You can also select all OBSIDs from a specific NICER observing cycle using the `cycle` command followed by the cycle number. The following example would add all cycle 1 OBSIDs from the source you set, and add them all to the queue.
+
+        autoNICER > cycle 1
+
 To see all the OBSIDs you have selected, enter `sel` as seen below, which will list all OBSIDs currently in the queue.
 
         autoNICER > sel
@@ -59,9 +63,21 @@ If you really messed up and just want to start over but with the same source tar
 
         autoNICER > rm all
 
-If you have numerous OBSID's selected, and you want to eliminate a specific one from the queue you can enter `rm` followed by the OBSID you want to remove... i.e. (using the OBSID 3013010102 as an example)
+If you have numerous OBSIDs selected, and you want to eliminate a specific one from the queue you can enter `rm` followed by the OBSID you want to remove... i.e. (using the OBSID 3013010102 as an example)
 
         autoNICER > rm 3013010102
 
+REMEMBER: If at any point autoNICER says it cannot find the OBSID you wish to add to a queue...
+1. Make sure the OBSID is publicly available
+2. In some cases it may take a few days for the API to update newly available OBSIDs
+
+Once you are done selecting all of the OBSIDs you want to retrieve an reduce enter `done`... i.e. 
+
+        autoNICER > done
+
+If at any point you encounter an issue you can either use `exit` in the autoNICER prompt of control+c out of the program. You can also kill any data retrieval or reduction with autoNICER with control+c as well.
+
+After entering `done` you should see autoNICER begin to download and then reduce the OBSIDs you have selected. All OBSIDs are downloaded and reduced one at a time, in series.
+> This is since some datasets can be extraordinarily large in size (SCO X-1 and Crab looking at you'll) 
 
 # Using Existing Data
