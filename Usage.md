@@ -32,6 +32,18 @@ Please ensure that the drive on your machine has enough disk memory as NICER dat
 
 > If a barycenter correction is performed the non-barycenter corrected mpu7_cl.evt file will also be gzipped
 
+Additionally it is useful to point out that the all settings except for logging are able to be set from the command line using the following command line arguments
+
+`--src` [string] - sets the target source
+
+`--bc` [True] - sets the barycenter correction setting to yes
+
+`--compress` [True] - sets the compression setting option to yes
+
+> If you elect to use the command line to establish your settings then there is no option for logging
+
+> If at any point you want to check your settings from the autoNICER prompt you can enter `settings` to have your settings displayed
+
 4. From this point if everything resolves correctly you should see the autoNICER prompt.
 
         autoNICER >
@@ -81,3 +93,15 @@ After entering `done` you should see autoNICER begin to download and then reduce
 > This is since some datasets can be extraordinarily large in size (SCO X-1 and Crab looking at you'll) 
 
 # Using Existing Data
+
+AutoNICER also can reprocess existing OBSID datasets you have available. You can either work with one dataset at a time or with multiple datasets. The following command line arguments will be particularly relevant to working with existing data.
+
+`--checkcal` [True] - checks if a mpu7_cl.evt file is up to date with the latest NICER calibrations
+
+`--reprocess` [True] - will reprocess the existing dataset(s) with nicerl2 using a default data reduction procedure
+
+`--bc` [True] - will ensure a barycenter correction is performed if reprocessing
+
+`--compress` [True] - ensures compression of ufa files with reprocessing and if barycenter correcting, the non-barycenter corrected cl.evt file will be gzipped
+
+`--inlist` [string or list multiple dirs] - path to log file for navigation when reprocessing or checking multiple files OR unix-like entry to establish a list of directories to be reprocessed or to have calibrations checked
